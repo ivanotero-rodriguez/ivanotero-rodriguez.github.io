@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iván Otero Rodríguez | Ingeniería de datos · Madrid</title>
+<meta name="description" content="Portfolio de Iván Otero Rodríguez, estudiante de Ingeniería y Sistemas de Datos en la UPM. ControlPack, análisis de fútbol 7 con Pedrismo FC y despliegues en Kubernetes.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="marca.svg"><link rel="preload" href="fonts/700Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="portfolio.js" defer></script>
+<script src="details.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 8.5 7 8.5-7"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 2.5v13m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="m7 4 12 8-12 8Z" fill="currentColor"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.3" d="M8 5v14m8-14v14"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/></symbol>
+</svg>
+<a class="skip" href="#principal">Ir al contenido</a>
+<header><div class="wrap bar">
+<a class="logo" href="#inicio" aria-label="Iván Otero, inicio"><img src="marca.svg" alt="" width="58" height="44"></a>
+<nav id="menu" aria-label="Navegación principal"><a href="#inicio" aria-current="location">Inicio</a><a href="#proyectos">Proyectos</a><a href="#sobre-mi">Sobre mí</a><a href="#cv">CV visual</a><a href="#blog">Blog</a></nav>
+<a href="#contacto" class="button black"><svg><use href="#mail"/></svg>Contacto</a>
+<button id="mobile" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menú"><i></i><i></i></button>
+</div></header>
+<main id="principal">
+<section id="inicio" class="intro">
+<div class="landscape"><canvas id="wave" aria-hidden="true"></canvas></div>
+<div class="wrap hero">
+<div class="bio">
+<p class="eyebrow"><span class="line"></span>Ingeniería de datos</p>
+<h1>Iván Otero<br>Rodríguez<span>.</span></h1>
+<p class="lead">Estudio Ingeniería y Sistemas de Datos en la UPM. Con Python y SQL desarrollo aplicaciones web y analizo datos, desde el seguimiento de paquetes hasta los resultados de mi equipo de fútbol.</p>
+<div class="actions"><a class="button primary" href="#proyectos">Ver proyectos</a><a class="button outline" href="CV-Ivan-Otero.pdf" download><svg><use href="#download"/></svg>Descargar CV</a></div>
+</div>
+<button class="round motion" aria-label="Pausar animación" title="Pausar animación"><svg><use href="#pause"/></svg></button>
+</div></section>
+<section class="wrap block" id="proyectos">
+<div class="section-head"><h2>Proyectos destacados<span>.</span></h2>
+<a class="github" href="https://github.com/ivanotero-rodriguez" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" style="stroke:none;fill:currentColor"><path d="M12 .7A11.55 11.55 0 0 0 8.35 23.2c.58.1.79-.25.79-.56v-2.15c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.71 1.26 3.37.97.1-.75.4-1.26.74-1.55-2.58-.3-5.3-1.29-5.3-5.73 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.48.11-3.07 0 0 .99-.32 3.19 1.19a11.2 11.2 0 0 1 5.82 0c2.21-1.51 3.2-1.19 3.2-1.19.64 1.59.23 2.77.11 3.07.75.81 1.2 1.84 1.2 3.11 0 4.46-2.72 5.42-5.31 5.71.42.36.79 1.07.79 2.16v3.18c0 .31.21.67.8.56A11.55 11.55 0 0 0 12 .7Z"/></svg>GitHub</a></div>
+<div class="cards">
+<article class="card"><div class="cover cp-cover" aria-hidden="true">
+<div class="cp-label">
+<div class="cp-brand"><img src="media/controlpack-logo.png" alt="" width="1024" height="1024"></div>
+<div class="cp-bar"><svg width="100%" viewBox="0 0 130 10" preserveAspectRatio="none" fill="currentColor"><rect x="0" y="0" height="10" width="2"/><rect x="3" y="0" height="10" width="1"/><rect x="6" y="0" height="10" width="1"/><rect x="8" y="0" height="10" width="3"/><rect x="12" y="0" height="10" width="1"/><rect x="14" y="0" height="10" width="2"/><rect x="19" y="0" height="10" width="4"/><rect x="24" y="0" height="10" width="1"/><rect x="27" y="0" height="10" width="1"/><rect x="29" y="0" height="10" width="2"/><rect x="33" y="0" height="10" width="2"/><rect x="36" y="0" height="10" width="1"/><rect x="38" y="0" height="10" width="3"/><rect x="42" y="0" height="10" width="2"/><rect x="47" y="0" height="10" width="1"/><rect x="49" y="0" height="10" width="1"/><rect x="52" y="0" height="10" width="1"/><rect x="54" y="0" height="10" width="3"/><rect x="59" y="0" height="10" width="2"/><rect x="62" y="0" height="10" width="2"/><rect x="65" y="0" height="10" width="1"/><rect x="67" y="0" height="10" width="1"/><rect x="71" y="0" height="10" width="3"/><rect x="75" y="0" height="10" width="1"/><rect x="78" y="0" height="10" width="2"/><rect x="81" y="0" height="10" width="4"/><rect x="87" y="0" height="10" width="1"/><rect x="89" y="0" height="10" width="1"/><rect x="91" y="0" height="10" width="2"/><rect x="94" y="0" height="10" width="2"/><rect x="99" y="0" height="10" width="1"/><rect x="101" y="0" height="10" width="3"/><rect x="106" y="0" height="10" width="2"/><rect x="109" y="0" height="10" width="1"/><rect x="112" y="0" height="10" width="1"/><rect x="114" y="0" height="10" width="1"/><rect x="116" y="0" height="10" width="3"/><rect x="120" y="0" height="10" width="2"/><rect x="125" y="0" height="10" width="2"/><rect x="128" y="0" height="10" width="1"/></svg><b>CP001</b></div>
+</div></div>
+<div class="tag">Desarrollo web</div><h3><button data-show="controlpack">ControlPack</button></h3>
+<p>Desarrollé una aplicación para registrar paquetes y consultar el estado de cada envío desde la web o una API.</p>
+<div class="stack">Flask · MySQL · SQLAlchemy</div><div class="explore" aria-hidden="true">Probar el seguimiento<svg><use href="#plus"/></svg></div></article>
+<article class="card">
+<div class="cover"><img class="team-photo" src="media/pedrismo-fc.webp" alt="El equipo de Pedrismo FC en el campo de fútbol 7" width="1152" height="1536"></div>
+<div class="tag">Análisis deportivo</div><h3><button data-show="futbol">Pedrismo FC</button></h3>
+<p>Comparé dos temporadas de fútbol 7 con datos del Ayuntamiento de Madrid y vídeos de mi equipo.</p>
+<div class="stack">Python · pandas · Matplotlib</div><div class="explore" aria-hidden="true">Comparar temporadas<svg><use href="#plus"/></svg></div></article>
+<article class="card"><div class="cover"><img src="media/nube.webp" alt="Cableado de un equipo de red" width="1200" height="800"></div>
+<div class="tag">Computación en la nube</div><h3><button data-show="nube">Web en Kubernetes</button></h3>
+<p>En pareja, desplegamos una web con cuatro réplicas y comprobamos el acceso desde dentro y fuera del clúster.</p>
+<div class="stack">Docker · Kubernetes · Minikube</div><div class="explore" aria-hidden="true">Ver el despliegue<svg><use href="#plus"/></svg></div></article>
+
+</div></section>
+<section id="sobre-mi" class="tint"><div class="wrap profile">
+<div class="portrait"><img src="media/ivan.png" alt="Retrato de Iván Otero Rodríguez" width="280" height="280" loading="lazy"><button class="button black" data-show="video"><svg><use href="#play"/></svg>Ver vídeo CV</button></div>
+<div class="story"><h2>Sobre mí<span>.</span></h2>
+<p>Soy Iván y estudio tercero de Ingeniería y Sistemas de Datos en la ETSIT de la Universidad Politécnica de Madrid. Lo que más disfruto es seguir el recorrido de un dato. En ControlPack, por ejemplo, puedo seguir un envío desde que alguien rellena el formulario hasta que otra aplicación consulta su estado.</p>
+<p>Dar clases particulares me enseñó a buscar otra forma de explicar una idea cuando la primera falla. Aplico ese aprendizaje al diseñar gráficas. Si mis compañeros de equipo pueden decidir qué jugada revisar al ver una de ellas, sé que les ha resultado útil.</p>
+<p>Busco mis primeras prácticas en ingeniería de datos. Me gustaría trabajar con un equipo que combine desarrollo, análisis y contacto con quienes utilizan los resultados.</p>
+<a class="inline" href="#cv">Ver mi CV infográfico<svg viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></div>
+</div></section>
+<section class="wrap block" id="cv" aria-labelledby="visualTitle">
+<div class="section-head"><h2 id="visualTitle">CV infográfico<span>.</span></h2>
+<a class="button outline" href="CV-Infografico-Ivan-Otero.pdf" download><svg><use href="#download"/></svg>Descargar CV visual</a></div>
+<div class="cvGrid">
+<div class="cvHistory">
+<h3>Trayectoria</h3>
+<ol class="cvAxis">
+<li><div class="cvDate">2024 – Actualidad</div><strong>Ingeniería y Sistemas de Datos</strong><p>3.º de grado · ETSIT, Universidad Politécnica de Madrid</p></li>
+<li><div class="cvDate">2022 – 2024</div><strong>Bachillerato de Ciencias Tecnológicas</strong><p>Gredos San Diego de Moratalaz</p></li>
+</ol>
+<div class="cvWork"><h3>Experiencia</h3>
+<p>He diseñado webs para gimnasios y dado clases de matemáticas, física e informática. También he trabajado en eventos y logística con Newline, Siglo 21 y BNM.</p>
+<button class="inline" data-show="trayectoria">Ver trayectoria y competencias<svg><use href="#plus"/></svg></button></div>
+<div class="cvLang"><b>Español</b> Nativo <i></i> <b>Inglés</b> Nivel alto</div>
+</div>
+<div class="cvMap">
+<h3>Competencias por proyecto</h3>
+<p>Elige un proyecto para ver cómo usé cada herramienta.</p>
+<div class="cvGraph">
+<div class="cvProjects" role="group" aria-label="Destacar un proyecto"><button type="button" class="branch b0" data-branch="0" aria-pressed="false" aria-describedby="tool0 tool1 tool2 tool3" aria-controls="cvResult"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5v3"/></svg><span>ControlPack<small>Desarrollo web</small></span></button><button type="button" class="branch b1" data-branch="1" aria-pressed="false" aria-describedby="tool3 tool4 tool5" aria-controls="cvResult"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M12 4v16M2 9h3v6H2m20-6h-3v6h3"/></svg><span>Pedrismo FC<small>Análisis de datos</small></span></button><button type="button" class="branch b2" data-branch="2" aria-pressed="false" aria-describedby="tool6 tool7 tool8" aria-controls="cvResult"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18H6a4.5 4.5 0 0 1-.7-9A7 7 0 0 1 19 10a4 4 0 0 1-.5 8H17M12 21V11m-4 4 4-4 4 4"/></svg><span>Web en la nube<small>Infraestructura</small></span></button></div>
+<svg width="100%" height="100%" class="cvCurves" aria-hidden="true" viewBox="0 0 100 306" preserveAspectRatio="none"><path class="b0" data-line="0" d="M0 67 C51 67 49 17 100 17"/><path class="b0" data-line="0" d="M0 67 C51 67 49 51 100 51"/><path class="b0" data-line="0" d="M0 67 C51 67 49 85 100 85"/><path class="b0" data-line="0" d="M0 67 C51 67 49 119 100 119"/><path class="b1" data-line="1" d="M0 156 C51 156 49 119 100 119"/><path class="b1" data-line="1" d="M0 156 C51 156 49 153 100 153"/><path class="b1" data-line="1" d="M0 156 C51 156 49 187 100 187"/><path class="b2" data-line="2" d="M0 255 C51 255 49 221 100 221"/><path class="b2" data-line="2" d="M0 255 C51 255 49 255 100 255"/><path class="b2" data-line="2" d="M0 255 C51 255 49 289 100 289"/></svg>
+<ul class="cvTools" aria-label="Tecnologías"><li data-members="0" id="tool0">Flask</li><li data-members="0" id="tool1">MySQL</li><li data-members="0" id="tool2">SQLAlchemy</li><li data-members="0 1" id="tool3">Python</li><li data-members="1" id="tool4">pandas</li><li data-members="1" id="tool5">Matplotlib</li><li data-members="2" id="tool6">Docker</li><li data-members="2" id="tool7">Kubernetes</li><li data-members="2" id="tool8">Minikube</li></ul></div>
+<div id="cvResult" aria-live="polite" aria-atomic="true"><p>En ControlPack usé Python para consultar envíos. En Pedrismo lo usé para comparar los resultados de dos temporadas.</p></div>
+</div></div></section>
+<section id="blog" class="wrap block"><div class="section-head"><h2>Blog<span>.</span></h2></div>
+<article class="post"><div class="tag">Calidad de datos</div><h3><button data-show="csv">¿Qué hago si el CSV dice que el partido sigue pendiente?</button></h3><svg><use href="#plus"/></svg></article>
+<article class="post"><div class="tag">Desarrollo web</div><h3><button data-show="api">Del formulario a la API de ControlPack</button></h3><svg><use href="#plus"/></svg></article>
+</section>
+</main>
+<footer id="contacto"><div class="wrap"><h2>¿Hablamos?</h2>
+<p>Estoy en Madrid y busco prácticas en ingeniería de datos.</p>
+<div class="address"><a href="mailto:ivanzator06@gmail.com">ivanzator06@gmail.com</a><button type="button" class="round" id="copyEmail" aria-label="Copiar correo"><svg><use href="#copy"/></svg></button><span role="status" id="copied"></span></div>
+<div class="footNav"><a href="#inicio">Iván Otero Rodríguez</a><div><a href="https://www.linkedin.com/in/ivan-otero-rodriguez/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/ivanotero-rodriguez" target="_blank" rel="noopener">GitHub</a><a href="CV-Ivan-Otero.pdf" download>CV en PDF</a></div></div>
+</div></footer>
+<dialog aria-labelledby="modalHeading"><div class="modalInside"><div class="closebar"><button class="round close" aria-label="Cerrar"><svg><use href="#plus"/></svg></button></div><div id="bodyContent"></div></div></dialog>
+</body></html>
