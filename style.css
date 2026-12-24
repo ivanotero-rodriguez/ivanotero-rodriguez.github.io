@@ -259,3 +259,8 @@ nav.open{display:block}nav a{display:block;padding:13px 0;border-top:1px solid v
 .reading .cp-more :is(.button,.inline){margin:0}
 @media(max-width:420px){.demo-heading{font-size:.98rem}.demo-heading strong{gap:6px}.demo-heading span{font-size:.73rem;padding:3px 6px}}
 @media(prefers-reduced-motion:reduce){.cp-label{transition:none}}
+.card a.button {
+    position: relative;
+    z-index: 2;
+    pointer-events: auto;
+}
